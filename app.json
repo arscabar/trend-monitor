@@ -13,15 +13,15 @@
       "id": "scrape",
       "label": "금일 동향 수집 실행",
       "kind": "command",
-      "cmd": ".venv\\Scripts\\python.exe scraper.py",
-      "timeoutSec": 180
+      "cmd": "powershell -NoProfile -ExecutionPolicy Bypass -File run.ps1 scraper.py",
+      "timeoutSec": 300
     },
     {
       "id": "summarize",
       "label": "한국어 요약 생성",
       "kind": "command",
-      "cmd": ".venv\\Scripts\\python.exe summarize.py",
-      "timeoutSec": 220
+      "cmd": "powershell -NoProfile -ExecutionPolicy Bypass -File run.ps1 summarize.py",
+      "timeoutSec": 300
     }
   ],
   "outputs": {
